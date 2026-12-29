@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Aira</string>
+    <string name="accessibility_description">Aira выполняет автоматические касания в выбранной пользователем точке экрана.</string>
+</resources>
